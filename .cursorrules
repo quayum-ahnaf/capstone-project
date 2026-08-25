@@ -1,0 +1,16 @@
+# Project Overview & Tech Stack
+- Framework: Next.js (App Router)
+- Language: TypeScript
+- Styling: Tailwind CSS
+- Animation: Framer Motion
+- Form Validation: React Hook Form + Zod
+
+# Development Guidelines
+- Always write modular, reusable, and type-safe React components.
+- Use explicit TypeScript interfaces/types for all component props and form schemas.
+- Ensure all interactive elements follow standard web accessibility (a11y) practices.
+
+# Learned Project Rules
+1. Always use `react-hook-form` paired with `zod` and `@hookform/resolvers/zod` for form state management and schema validation—never rely on native HTML5 validation attributes alone.
+2. Ensure every form input has an explicitly linked `<label>` element via `htmlFor` and dynamically manages `aria-invalid` attributes for screen readers.
+3. Form validation error messages must always render below the corresponding input using explicit error utility styling (e.g., `text-sm text-red-500 mt-1`) for visual consistency.
